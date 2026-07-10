@@ -1,0 +1,4 @@
+[Desktop Entry]
+Name=Picom
+Exec=picom --backend xrender
+Type=Application

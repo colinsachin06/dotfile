@@ -1,0 +1,31 @@
+# Git
+.git/
+
+# Caches
+cache/
+Cache/
+*.cache
+
+# Firefox/Chrome profiles
+mozilla/
+BraveSoftware/
+
+# Discord
+discord/
+
+# Spotify
+spotify/
+
+# VS Code cache
+Code/
+
+# Temporary backups
+*.bak
+*.backup*
+*.tmp
+
+# Logs
+*.log
+
+# Secrets
+.env
